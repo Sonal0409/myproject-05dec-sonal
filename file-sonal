@@ -1,0 +1,27 @@
+Services in Kubernetes
+=================================
+
+1. Cluster IP service:
+This service is created for pod to pod communication
+Allows communication with in the cluster 
+
+Service requires 3 details:
+
+- type of service 
+- select the pods in order to forward the user traffic [Endpoints/destination]
+- port mapping
+
+
+2. NodePort service 
+This service is created for browser to pod communication
+Allows communication outside the cluster 
+
+Service requires 3 details:
+
+- type of service 
+- select the pods in order to forward the user traffic [Endpoints/destination]
+- port mapping
+    3 ports :
+       - service port 
+       - container port 
+       - VM port - Node Port - port open on every worker machine  
