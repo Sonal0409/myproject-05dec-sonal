@@ -6,3 +6,4 @@ git branch -M main
 git remote add origin https://github.com/yashartha71/myproject-01.git
 git push -u origin main
 Create a new commit
+merge the files from dev branch
